@@ -25,6 +25,7 @@ nav {
 }
 
 img{
+  padding: 2px;
     width: 80px;
     height: auto;
     border-radius: 50%;
@@ -134,7 +135,7 @@ nav ul {
 }
 
 .tooltip .tooltiptext {
-  visibility: hidden;
+  visibility:visible;
   width: 120px;
   background-color: black;
   color: #f2f2f2;
@@ -211,6 +212,7 @@ nav ul {
 }
 
 main{
+  background-color: #ebd99f;
   max-width: 1600px;
   max-height: auto;
   justify-content: center;
@@ -238,6 +240,7 @@ main{
     
     /* Create four equal columns that floats next to each other */
     .column {
+      
       float: left;
       width: 25%;
     }
@@ -251,6 +254,7 @@ main{
     
     /* Content */
     .content {
+      border: solid black 2px;
       background-color: #c4bfc0;
       padding: 10px;
     }
@@ -289,9 +293,46 @@ main{
   }
 }
 footer{
+  padding: 50px;
+  text-align: right;
   max-height: 300px;
-  background-color: black;
-  color: white;
+  background-color:#717171;
+  color:#ddb945;
   margin: 0;
   bottom: 0;
+}
+
+.featured-image {
+  display: block;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.centered-text {
+  text-align: center;
+  font-weight: bold;
+  border:#717171 dashed 3px;
+}
+
+.container2 {
+  background-color: #ebd99f;
+  
+  display: flex;
+  flex-direction: row;
+}
+
+.housingApp {
+  color: white;
+  background-color: black;
+  border: 3px solid #555960;
+  /* width: 800px; */
+}
+
+.submitButton {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #CFB991;
 }
