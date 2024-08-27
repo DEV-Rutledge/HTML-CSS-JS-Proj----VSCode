@@ -1,0 +1,297 @@
+.body{
+    margin: 0 auto;
+    width: 100%;
+    background-color: #ddb945;
+}
+
+.header {
+    align-content: center ;
+    font-family: United Sans, sans-serif;
+    text-align: center;
+    width: 100%;
+    height: 100px;
+    margin: 0;
+    background-color: #ddb945;
+    color: black
+}
+
+
+nav {
+    margin: 0;
+    width: 100%;
+    background-color: #cfb991;
+    display: flex;
+    border: black solid 2px;
+}
+
+img{
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    }
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #cfb991;
+    display: inline;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.menu {
+    display: flex;
+    
+    
+}
+
+.menu li a {
+    
+    color: rgb(112, 128, 144);
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background-color: #000000;
+    border-radius: 5px;
+}
+
+.carousel{
+    width: 100%;
+    height: 220px;
+    background-color: black;
+}
+
+* {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1200px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display:none;
+
+  img{
+    max-width: 1200px;
+    max-height: 150px;
+    padding-top: 5px;
+    object-fit:contain;
+    
+  }
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select:none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  width: 100%;
+  text-align: center;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #f2f2f2;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 10px 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+  
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+.leftDiv {
+  display: flex;
+  width: 50%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #ddb945;
+}
+
+.rightDiv {
+  width: 50%;
+  padding: 20px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ebd99f;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+main{
+  max-width: 1600px;
+  max-height: auto;
+  justify-content: center;
+  align-content: center;
+  text-align: center;
+
+  .shoptext{
+    color: #555960;
+  }
+  .shopitems{
+
+    p{
+      font-weight: bold;
+    }
+    
+    .row {
+      margin: 8px auto ;
+    }
+    
+    /* Add padding BETWEEN each column (if you want) */
+    .row,
+    .row > .column {
+      padding: 8px;
+    }
+    
+    /* Create four equal columns that floats next to each other */
+    .column {
+      float: left;
+      width: 25%;
+    }
+    
+    /* Clear floats after rows */
+    .row:after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+    
+    /* Content */
+    .content {
+      background-color: #c4bfc0;
+      padding: 10px;
+    }
+    
+    /* Responsive layout - makes a two column-layout instead of four columns */
+    @media screen and (max-width: 900px) {
+      .column {
+        width: 50%;
+      }
+    }
+    
+    /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+    @media screen and (max-width: 600px) {
+      .column {
+        width: 100%;
+      }
+    }
+  }
+
+  .shopgiveaway{
+    max-height: 800px;
+    background-color: black;
+
+    h3{
+      padding: 20px;
+      color: white;
+      border: solid 1px white;
+    }
+
+    img{
+      max-width: 700px;
+      max-height: 400px;
+      border-radius: 10%;
+      
+    }
+  }
+}
+footer{
+  max-height: 300px;
+  background-color: black;
+  color: white;
+  margin: 0;
+  bottom: 0;
+}

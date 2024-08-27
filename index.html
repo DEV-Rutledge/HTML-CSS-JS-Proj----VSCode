@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="carouselenabler.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="header">Welcome to Purdue University</h1>
+  </header>
+      
+  <nav>
+    <div>
+      <img src="/images/purduePete.jpg" alt="Purdue Logo">
+    </div>
+      
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="request.html">Request</a></li>
+    </ul>
+  </nav>
+
+  <main>
+      <div class="container">
+
+        <div class="rightDiv">
+          <section>
+            <div class="carousel">
+              <!-- Slideshow container -->
+              <div class="slideshow-container">
+              
+                <!-- Full-width images with number and caption text -->
+                <div class="mySlides fade">
+                  <div class="numbertext">1 / 3</div>
+                  <img src="/images/northHall.jpg" style="width:100%">
+                  <div class="tooltip">Purdue North Hall Building
+                    <span class="tooltiptext">Purdue North Hall Building</span>
+                  </div>
+                </div>
+                
+                <div class="mySlides fade">
+                  <div class="numbertext">2 / 3</div>
+                  <img src="/images/purdueBuilding.jpg" style="width:100%">
+                  <div class="tooltip">Purdue Building
+                    <span class="tooltiptext">Purdue Building</span>
+                  </div>
+                </div>
+              
+                <div class="mySlides fade">
+                  <div class="numbertext">3 / 3</div>
+                  <img src="/images/purdueEntrance.jpg" style="width:100%">
+                  <div class="tooltip">Purdue Entrance
+                    <span class="tooltiptext">Purdue Entrance</span>
+                  </div>
+                </div>
+              
+                <!-- Next and previous buttons -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+              </div>
+              <br>
+                    <!-- The dots/circles -->
+      <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+    </div>
+  </section>
+        </div>
+        <div class="leftDiv">
+          <p> Throughout our history, generations of Boilermakers have left their mark. 
+        In small steps and giant leaps. And today, we continue in those footsteps. 
+        Because the world still faces tough challenges. 
+        The adventure still lies ahead. So we keep learning. We keep going. 
+        We keep going with every tiny epiphany that comes from the thrill of discovery.
+        We keep going with each unexpected realization that uncovers new knowledge and possibility.
+        We keep going because its what keeps us going. Persistent in our pursuit of innovation, 
+        again and again and again. We leave nothing untried, nothing untested and nothing undone.
+        Its why we work harder here.  Why we strive to be our best, so we can become the best.
+        Because we are the instigators of progress.  Its what we live for.
+        And its what were here for. Always, always, taking the next step, together.
+        Because every giant leap starts with one small step.
+          </p> 
+        </div>
+      </div>
+  </main>
+      
+    <footer>
+      <div>Purdue University &copy;</div>
+    </footer>
+    
+</body>
+</html>

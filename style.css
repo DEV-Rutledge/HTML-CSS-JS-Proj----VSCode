@@ -1,0 +1,40 @@
+.featured-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.centered-text {
+  text-align: center;
+}
+
+.container {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+.housingApp {
+  color: white;
+  background-color: black;
+  border: 3px solid #555960;
+  /* width: 800px; */
+}
+
+.submitButton {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #CFB991;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 430px) {
+  .container {
+    flex-direction: column;
+  }
+}

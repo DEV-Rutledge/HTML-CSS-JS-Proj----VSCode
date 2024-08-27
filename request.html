@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css" >
+
+</head>
+
+<body>
+    <nav>
+        <div>
+            <img src="logoimage.png" alt="Purdue Logo">
+        </div>
+        <ul class="menu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="request.html">Request</a></li>
+          </ul>
+    </nav>
+
+    <h1 class="centered-text">Purdue Housing</h1>
+
+    <br />
+
+    <div class="container"> 
+        <article> 
+            <img class="featured-image" alt="The North Hall residence hall at Purdue University in Indianapolis." src="images/northHall.jpg">
+    
+            <br />
+    
+            <p class="centered-text">Embark on your Purdue University in Indianapolis journey with an immersive learning experience. University Residences is thrilled to welcome Purdue in Indianapolis students into our community where growth and collaboration are at the heart of your college adventure.</p>
+        </article>
+        
+        <aside class="housingApp">
+            <h2 class="centered-text" style="color: #CFB991">Submit your Housing Application Today!</h2>
+
+            <form id="housingForm" action="submitted.html" method="get">
+                <label for="firstName">First Name: </label>
+                <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="first name"
+                    size="15"
+                    required
+                    minlength="1"
+                    maxlength="60"
+                />
+
+                <br /><br />
+
+                <label for="lastName">Last Name: </label>
+                <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="last name"
+                    size="15"
+                    required
+                    minlength="1"
+                    maxlength="60"
+                />
+
+                <br /><br />
+
+                <label for="phoneNumber">Phone Number: </label>
+                <input
+                    type="number"
+                    id="phoneNumber"
+                    name="phoneNumber"
+                    placeholder="xxx-xxx-xxxx"
+                    size="10"
+                    required
+                    maxlength="10"
+                />
+
+                <br /><br />
+
+                <label for="emailAddress">Email Address: </label>
+                <input
+                    type="email"
+                    id="emaiAddress"
+                    name="emaiAddress"
+                    placeholder="xxx@xxxxx.com"
+                    size="20"
+                    required
+                />
+
+                <br /><br />
+
+                <label for="communities">Choose a Community:</label>
+                <select name="communities" id="communities">
+                    <option value="northHall">North Hall</option>
+                    <option value="lux">LUX on Capitol</option>
+                </select>
+
+                <br /><br />
+
+                <input class="submitButton" type="submit" id="process" />
+
+            </form>
+        </aside>
+    </div>
+
+    
+</body>
+</html>
